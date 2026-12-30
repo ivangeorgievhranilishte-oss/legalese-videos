@@ -1,0 +1,53 @@
+{
+ "total": 37.91525,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You buy an old piano. Inside, there's twenty thousand dollars in cash. Is it tax-free?",
+   "start": 0.12,
+   "dur": 5.558
+  },
+  {
+   "id": "no",
+   "text": "In the U.S., no! This is Legalese Translated.",
+   "start": 5.998,
+   "dur": 3.24
+  },
+  {
+   "id": "true",
+   "text": "Something like it really happened. An Ohio couple paid fifteen dollars for a used piano.",
+   "start": 9.558,
+   "dur": 5.504
+  },
+  {
+   "id": "found",
+   "text": "Seven years later, they found over four thousand dollars inside.",
+   "start": 15.382,
+   "dur": 3.885
+  },
+  {
+   "id": "court",
+   "text": "They paid the tax. Then they went to court to get it back. And they lost.",
+   "start": 19.587,
+   "dur": 3.824
+  },
+  {
+   "id": "rule",
+   "text": "The rule still stands. If you find money and get to keep it, it counts as income that year.",
+   "start": 23.731,
+   "dur": 5.114
+  },
+  {
+   "id": "owner",
+   "text": "But get to keep it matters. The real owner may still have a claim.",
+   "start": 29.166,
+   "dur": 3.67
+  },
+  {
+   "id": "end",
+   "text": "So before you spend it, check who owns it. Follow for more tax, translated.",
+   "start": 33.156,
+   "dur": 4.44
+  }
+ ]
+}
