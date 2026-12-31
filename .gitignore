@@ -2,3 +2,6 @@ node_modules/
 *.onnx
 *.bin
 *.wav
+studio/shots/
+studio/shots.jpg
+studio/thumb.png

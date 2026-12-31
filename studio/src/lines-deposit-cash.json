@@ -1,0 +1,53 @@
+{
+ "total": 44.138416666666664,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You have twenty thousand dollars in cash. It's completely legal money. Can you just deposit it?",
+   "start": 0.12,
+   "dur": 5.689
+  },
+  {
+   "id": "yes",
+   "text": "In the U.S., yes! But don't do what Sam does next. This is Legalese Translated.",
+   "start": 6.109,
+   "dur": 5.291
+  },
+  {
+   "id": "rule",
+   "text": "Banks must report cash deposits over ten thousand dollars. That report isn't a tax, and it isn't an accusation.",
+   "start": 11.7,
+   "dur": 7.374
+  },
+  {
+   "id": "split",
+   "text": "So Sam gets clever. He splits the money into smaller deposits, so nobody files a report.",
+   "start": 19.374,
+   "dur": 5.782
+  },
+  {
+   "id": "crime",
+   "text": "That's called structuring. And splitting cash to dodge the report is a federal crime, even when the money is clean.",
+   "start": 25.456,
+   "dur": 6.944
+  },
+  {
+   "id": "prison",
+   "text": "It can mean up to five years in prison.",
+   "start": 32.7,
+   "dur": 2.201
+  },
+  {
+   "id": "boring",
+   "text": "The boring way? One deposit. Show your ID. The bank files the form. Done.",
+   "start": 35.201,
+   "dur": 4.835
+  },
+  {
+   "id": "end",
+   "text": "So, would you have split it? Follow for more tax, translated.",
+   "start": 40.336,
+   "dur": 3.502
+  }
+ ]
+}
