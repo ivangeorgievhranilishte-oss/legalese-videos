@@ -1,0 +1,11 @@
+{"comp":"WinLose",
+"lines":[
+["hook", "You win twenty thousand dollars betting. Then you lose it all. Do you still owe tax?"],
+["yes", "In the U.S., you can! This is Legalese Translated."],
+["rule", "Your winnings count as income. And from twenty twenty-six, you can only deduct ninety percent of your losses."],
+["math", "So win twenty thousand, lose twenty thousand, and you deduct only eighteen. Two thousand dollars still counts as income."],
+["moth", "Money Sam doesn't have."],
+["worse", "And it gets worse. Losses only count if you itemize. Take the standard deduction, and all twenty thousand counts."],
+["diary", "So keep a diary of every bet. Dates, wins and losses. The IRS expects one."],
+["end", "Congress may change this rule. For now, it stands. Did you know? Follow for more tax, translated."]],
+"cues":[["chord",0,0],["coins",0,2],["thud",0,8],["ding",0,11],["thud",1,3],["ding",1,7],["ding",2,1],["ding",2,7],["thud",2,13],["ding",3,1],["ding",3,4],["ding",3,8],["thud",3,12],["ding",4,0],["thud",5,0],["ding",5,4],["ding",5,10],["thud",5,15],["ding",6,1],["ding",6,7],["ding",6,8],["ding",6,10],["chord",7,0],["thud",7,8],["ding",7,12]]}

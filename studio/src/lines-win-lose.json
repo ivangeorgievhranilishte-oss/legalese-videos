@@ -1,0 +1,53 @@
+{
+ "total": 45.4315,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You win twenty thousand dollars betting. Then you lose it all. Do you still owe tax?",
+   "start": 0.12,
+   "dur": 4.722
+  },
+  {
+   "id": "yes",
+   "text": "In the U.S., you can! This is Legalese Translated.",
+   "start": 5.142,
+   "dur": 3.416
+  },
+  {
+   "id": "rule",
+   "text": "Your winnings count as income. And from twenty twenty-six, you can only deduct ninety percent of your losses.",
+   "start": 8.858,
+   "dur": 6.633
+  },
+  {
+   "id": "math",
+   "text": "So win twenty thousand, lose twenty thousand, and you deduct only eighteen. Two thousand dollars still counts as income.",
+   "start": 15.792,
+   "dur": 7.564
+  },
+  {
+   "id": "moth",
+   "text": "Money Sam doesn't have.",
+   "start": 23.655,
+   "dur": 1.333
+  },
+  {
+   "id": "worse",
+   "text": "And it gets worse. Losses only count if you itemize. Take the standard deduction, and all twenty thousand counts.",
+   "start": 25.288,
+   "dur": 7.193
+  },
+  {
+   "id": "diary",
+   "text": "So keep a diary of every bet. Dates, wins and losses. The IRS expects one.",
+   "start": 32.781,
+   "dur": 5.636
+  },
+  {
+   "id": "end",
+   "text": "Congress may change this rule. For now, it stands. Did you know? Follow for more tax, translated.",
+   "start": 38.717,
+   "dur": 6.414
+  }
+ ]
+}
