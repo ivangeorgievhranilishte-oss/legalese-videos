@@ -1,0 +1,53 @@
+{
+ "total": 44.793166666666664,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You lend a friend twenty thousand dollars. Zero interest. Can you be taxed on interest you never got?",
+   "start": 0.12,
+   "dur": 6.256
+  },
+  {
+   "id": "yes",
+   "text": "In the U.S., yes! This is Legalese Translated.",
+   "start": 6.676,
+   "dur": 3.343
+  },
+  {
+   "id": "rule",
+   "text": "When your loans to a friend pass ten thousand dollars, the IRS can pretend you were paid interest. Then tax you on it.",
+   "start": 10.318,
+   "dur": 7.377
+  },
+  {
+   "id": "math",
+   "text": "On twenty thousand, that's roughly nine hundred dollars a year. Of pretend income.",
+   "start": 17.996,
+   "dur": 4.725
+  },
+  {
+   "id": "jar",
+   "text": "Sam checks the jar. Empty.",
+   "start": 23.021,
+   "dur": 1.843
+  },
+  {
+   "id": "out",
+   "text": "But there's a way out. Up to a hundred thousand dollars, if your friend's investment income is a thousand or less, the pretend interest is usually zero.",
+   "start": 25.164,
+   "dur": 9.544
+  },
+  {
+   "id": "paper",
+   "text": "Still, write it down. The amount, the date, the payback plan. Or your loan can look like a gift.",
+   "start": 35.008,
+   "dur": 5.819
+  },
+  {
+   "id": "end",
+   "text": "So, would you lend it? Follow for more tax, translated.",
+   "start": 41.127,
+   "dur": 3.366
+  }
+ ]
+}
